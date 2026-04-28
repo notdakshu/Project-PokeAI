@@ -1,0 +1,20 @@
+# Godot-specific ignores
+.godot/
+/android/
+/builds/
+export_presets.cfg
+
+# .NET/C# specific ignores
+bin/
+obj/
+*.sln.dotsettings.user
+.vs/
+.idea/
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# VS Code specific
+.vscode/
+.history/
